@@ -1,0 +1,80 @@
+{
+  "template": "app",
+  "imports": {
+    "Volo.Abp.LeptonXTheme": {
+      "version": "4.3.2",
+      "isInstalled": true
+    },
+    "Volo.Abp.OpenIddict.Pro": {
+      "version": "9.3.2",
+      "isInstalled": true
+    },
+    "Volo.Abp.AuditLogging.Pro": {
+      "version": "9.3.2",
+      "isInstalled": true
+    },
+    "Volo.Abp.Identity.Pro": {
+      "version": "9.3.2",
+      "isInstalled": true
+    },
+    "Volo.Abp.Account.Pro": {
+      "version": "9.3.2",
+      "isInstalled": true
+    },
+    "Volo.Abp.SettingManagement": {
+      "version": "9.3.2",
+      "isInstalled": true
+    },
+    "Volo.Abp.PermissionManagement": {
+      "version": "9.3.2",
+      "isInstalled": true
+    },
+    "Volo.Abp.FeatureManagement": {
+      "version": "9.3.2",
+      "isInstalled": true
+    }
+  },
+  "folders": {
+    "items": {
+      "src": {}
+    }
+  },
+  "packages": {
+    "Abp.Application": {
+      "path": "src/Abp.Application/Abp.Application.abppkg",
+      "folder": "src"
+    },
+    "Abp.Domain.Shared": {
+      "path": "src/Abp.Domain.Shared/Abp.Domain.Shared.abppkg",
+      "folder": "src"
+    },
+    "Abp.Application.Contracts": {
+      "path": "src/Abp.Application.Contracts/Abp.Application.Contracts.abppkg",
+      "folder": "src"
+    },
+    "Abp.HttpApi": {
+      "path": "src/Abp.HttpApi/Abp.HttpApi.abppkg",
+      "folder": "src"
+    },
+    "Abp.HttpApi.Client": {
+      "path": "src/Abp.HttpApi.Client/Abp.HttpApi.Client.abppkg",
+      "folder": "src"
+    },
+    "Abp.EntityFrameworkCore": {
+      "path": "src/Abp.EntityFrameworkCore/Abp.EntityFrameworkCore.abppkg",
+      "folder": "src"
+    },
+    "Abp.DbMigrator": {
+      "path": "src/Abp.DbMigrator/Abp.DbMigrator.abppkg",
+      "folder": "src"
+    },
+    "Abp.HttpApi.Host": {
+      "path": "src/Abp.HttpApi.Host/Abp.HttpApi.Host.abppkg",
+      "folder": "src"
+    },
+    "Abp.Domain": {
+      "path": "src/Abp.Domain/Abp.Domain.abppkg",
+      "folder": "src"
+    }
+  }
+}
